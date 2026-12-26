@@ -7,7 +7,6 @@ import {
   FileText,
   Lock,
   Smartphone,
-  Star,
   X,
 } from 'lucide-react';
 import {
@@ -75,7 +74,7 @@ export default function App() {
 
             <h1 className="mt-3 text-[32px] leading-[1.12] sm:text-5xl font-extrabold tracking-tight text-[#0F2B46]">
               +150 mapas visuales para el{' '}
-              <span className="text-[#E8A33D]">Nombramiento Docente</span> 2027
+              <span className="text-[#9A6206]">Nombramiento Docente</span> 2027
             </h1>
 
             <p className="mt-4 max-w-2xl mx-auto text-[15px] sm:text-lg leading-relaxed text-[#2B2B2B]">
@@ -88,7 +87,10 @@ export default function App() {
               <SafeImage
                 src={IMAGES.heroProduct}
                 alt="Colección de +150 mapas visuales para el Nombramiento Docente 2027"
+                width={640}
+                height={640}
                 loading="eager"
+                decoding="sync"
                 fetchPriority="high"
                 className="w-full h-auto rounded-2xl mx-auto shadow-[0_14px_34px_rgba(15,43,70,0.12)]"
                 fallbackLabel="+150 Mapas Visuales · Edición 2027"
@@ -108,31 +110,6 @@ export default function App() {
                 <Lock className="w-3.5 h-3.5 text-[#14707A] shrink-0" aria-hidden="true" />
                 <span>Compra 100% segura · Garantía de 7 días</span>
               </p>
-
-              <div className="mt-5 flex flex-col sm:flex-row items-center justify-center gap-2.5 sm:gap-3">
-                <SafeImage
-                  src={IMAGES.heroAvatars}
-                  alt="Docentes que estudian con los mapas visuales"
-                  loading="eager"
-                  className="h-9 sm:h-10 w-auto object-contain rounded-full"
-                  fallbackLabel="+1.900 docentes"
-                />
-                <div className="flex flex-col sm:flex-row items-center gap-1 sm:gap-2 text-sm font-semibold text-[#0F2B46]">
-                  <span
-                    className="inline-flex items-center gap-0.5 text-[#E8A33D]"
-                    aria-label="5 de 5 estrellas"
-                  >
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Star
-                        key={i}
-                        className="w-4 h-4 fill-[#E8A33D] text-[#E8A33D]"
-                        aria-hidden="true"
-                      />
-                    ))}
-                  </span>
-                  <span>+1.900 valoraciones máximas</span>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -189,7 +166,7 @@ export default function App() {
 
             <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
               Si no alcanzas 140 puntos,{' '}
-              <span className="text-[#E8A33D]">quedas fuera</span>
+              <span className="text-[#9A6206]">quedas fuera</span>
             </h2>
 
             <p className="mt-3 max-w-xl mx-auto text-[15px] sm:text-base leading-relaxed text-[#2B2B2B]">
@@ -225,7 +202,7 @@ export default function App() {
             <SectionEyebrow>ASÍ ES POR DENTRO</SectionEyebrow>
             <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
               Un tema. Lo esencial,{' '}
-              <span className="text-[#E8A33D]">bien explicado.</span>
+              <span className="text-[#9A6206]">bien explicado.</span>
             </h2>
           </div>
 
@@ -275,7 +252,7 @@ export default function App() {
             <div className="text-center">
               <SectionEyebrow>EL RECORRIDO</SectionEyebrow>
               <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
-                9 bloques. <span className="text-[#E8A33D]">150 mapas.</span>
+                9 bloques. <span className="text-[#9A6206]">150 mapas.</span>
               </h2>
               <p className="mt-3 max-w-xl mx-auto text-[15px] sm:text-base leading-relaxed text-[#2B2B2B]">
                 Todo lo que evalúa la prueba, organizado por áreas. Abre un
@@ -345,7 +322,7 @@ export default function App() {
               <SectionEyebrow>¿ES PARA TI?</SectionEyebrow>
               <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
                 ¿Te reconoces en estas{' '}
-                <span className="text-[#E8A33D]">situaciones?</span>
+                <span className="text-[#9A6206]">situaciones?</span>
               </h2>
               <p className="mt-3 max-w-xl mx-auto text-[15px] sm:text-base leading-relaxed text-[#2B2B2B]">
                 Los mapas convierten el temario del concurso en un repaso claro
@@ -378,7 +355,7 @@ export default function App() {
               <SectionEyebrow>¡Y HAY MÁS!</SectionEyebrow>
               <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
                 En el Plan Completo también{' '}
-                <span className="text-[#E8A33D]">recibes</span>
+                <span className="text-[#9A6206]">recibes</span>
               </h2>
               <p className="mt-3 text-[15px] sm:text-base leading-relaxed text-[#2B2B2B]">
                 6 bonos para organizar tu estudio y practicar para la prueba.
@@ -401,6 +378,10 @@ export default function App() {
                     <SafeImage
                       src={bonus.image}
                       alt={bonus.title}
+                      width={520}
+                      height={520}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-contain p-2"
                       fallbackLabel={`Bono ${bonus.number}: ${bonus.title}`}
                     />
@@ -448,7 +429,7 @@ export default function App() {
           <div className="max-w-3xl mx-auto text-center">
             <SectionEyebrow>TESTIMONIOS</SectionEyebrow>
             <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
-              Lo que dicen los <span className="text-[#E8A33D]">docentes</span>
+              Lo que dicen los <span className="text-[#9A6206]">docentes</span>
             </h2>
 
             <div className="mt-8 flex flex-col gap-5 max-w-lg mx-auto">
@@ -460,6 +441,10 @@ export default function App() {
                   <SafeImage
                     src={item.url}
                     alt={item.alt}
+                    width={520}
+                    height={924}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-auto object-contain"
                     fallbackLabel={item.alt}
                   />
@@ -478,7 +463,7 @@ export default function App() {
             <div className="text-center">
               <SectionEyebrow>ELIGE TU ACCESO</SectionEyebrow>
               <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
-                Empieza <span className="text-[#E8A33D]">hoy</span>
+                Empieza <span className="text-[#9A6206]">hoy</span>
               </h2>
             </div>
 
@@ -493,6 +478,10 @@ export default function App() {
                   <SafeImage
                     src={IMAGES.planBasico}
                     alt="Plan Básico: +150 mapas visuales en PDF"
+                    width={520}
+                    height={520}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full max-h-[220px] object-contain mx-auto"
                     fallbackLabel="Plan Básico"
                   />
@@ -518,8 +507,8 @@ export default function App() {
                       className="w-5 h-5 text-[#C0392B] shrink-0 mt-0.5 stroke-[2.5]"
                       aria-hidden="true"
                     />
-                    <span className="line-through font-medium">
-                      6 bonos de estudio
+                    <span className="font-medium">
+                      Sin los 6 bonos de estudio
                     </span>
                   </li>
                   <li className="flex items-start gap-2.5 text-[#C0392B]">
@@ -577,6 +566,10 @@ export default function App() {
                   <SafeImage
                     src={IMAGES.planCompleto}
                     alt="Plan Completo: +150 mapas visuales y 6 bonos de estudio"
+                    width={640}
+                    height={640}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full max-h-[240px] object-contain mx-auto"
                     fallbackLabel="Plan Completo"
                   />
@@ -677,11 +670,15 @@ export default function App() {
             <SafeImage
               src={IMAGES.guarantee}
               alt="Sello de garantía de 7 días"
+              width={520}
+              height={520}
+              loading="lazy"
+              decoding="async"
               className="w-36 sm:w-44 h-auto mx-auto object-contain"
               fallbackLabel="Garantía de 7 días"
             />
             <h2 className="mt-5 text-[28px] sm:text-3xl font-extrabold text-[#0F2B46]">
-              Garantía de <span className="text-[#E8A33D]">7 días</span>
+              Garantía de <span className="text-[#9A6206]">7 días</span>
             </h2>
             <p className="mt-3 text-[15px] sm:text-base leading-relaxed text-[#2B2B2B]">
               Si sientes que no es para ti, pides el reembolso dentro de los 7
@@ -696,7 +693,7 @@ export default function App() {
             <div className="text-center">
               <SectionEyebrow>PREGUNTAS FRECUENTES</SectionEyebrow>
               <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
-                Tus <span className="text-[#E8A33D]">dudas</span>
+                Tus <span className="text-[#9A6206]">dudas</span>
               </h2>
             </div>
 

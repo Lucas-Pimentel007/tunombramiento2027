@@ -63,7 +63,10 @@ export function MapCarousel() {
                 <SafeImage
                   src={map.url}
                   alt={copy === 0 ? map.alt : ''}
-                  loading="eager"
+                  width={520}
+                  height={735}
+                  loading="lazy"
+                  decoding="async"
                   draggable={false}
                   fallbackLabel={map.label}
                   className="w-full h-full object-cover object-top"

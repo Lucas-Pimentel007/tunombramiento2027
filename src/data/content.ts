@@ -20,51 +20,51 @@ export interface FaqItem {
 }
 
 export const IMAGES = {
-  heroProduct: 'https://i.ibb.co/wN1VkWgw/FILE-6.webp',
-  heroAvatars: 'https://i.ibb.co/qY0QBXq0/FILE.webp',
-  planBasico: 'https://i.ibb.co/wNkyxBdg/FILE-7.webp',
-  planCompleto: 'https://i.ibb.co/wN1VkWgw/FILE-6.webp',
-  guarantee: 'https://i.ibb.co/0p8r7p6x/FILE-9.webp',
+  heroProduct: 'https://wsrv.nl/?url=i.ibb.co/wN1VkWgw/FILE-6.webp&w=640&output=webp&q=75',
+  heroAvatars: 'https://wsrv.nl/?url=i.ibb.co/qY0QBXq0/FILE.webp&w=240&output=webp&q=75',
+  planBasico: 'https://wsrv.nl/?url=i.ibb.co/wNkyxBdg/FILE-7.webp&w=520&output=webp&q=75',
+  planCompleto: 'https://wsrv.nl/?url=i.ibb.co/wN1VkWgw/FILE-6.webp&w=640&output=webp&q=75',
+  guarantee: 'https://wsrv.nl/?url=i.ibb.co/0p8r7p6x/FILE-9.webp&w=520&output=webp&q=75',
 } as const;
 
 export const PREVIEW_MAPS: { url: string; alt: string; label: string }[] = [
   {
-    url: 'https://i.ibb.co/G3GF01qZ/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0002.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/G3GF01qZ/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0002.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 1 para el Nombramiento Docente 2027',
     label: 'Muestra 1',
   },
   {
-    url: 'https://i.ibb.co/rR7PCsJL/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0003.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/rR7PCsJL/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0003.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 2 para el Nombramiento Docente 2027',
     label: 'Muestra 2',
   },
   {
-    url: 'https://i.ibb.co/zWWDGfMf/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0004.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/zWWDGfMf/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0004.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 3 para el Nombramiento Docente 2027',
     label: 'Muestra 3',
   },
   {
-    url: 'https://i.ibb.co/MxCL03Sw/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0005.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/MxCL03Sw/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0005.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 4 para el Nombramiento Docente 2027',
     label: 'Muestra 4',
   },
   {
-    url: 'https://i.ibb.co/DgH52r06/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0006.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/DgH52r06/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0006.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 5 para el Nombramiento Docente 2027',
     label: 'Muestra 5',
   },
   {
-    url: 'https://i.ibb.co/k2BSYqGJ/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0007.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/k2BSYqGJ/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0007.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 6 para el Nombramiento Docente 2027',
     label: 'Muestra 6',
   },
   {
-    url: 'https://i.ibb.co/1JtdsBNL/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0008.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/1JtdsBNL/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0008.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 7 para el Nombramiento Docente 2027',
     label: 'Muestra 7',
   },
   {
-    url: 'https://i.ibb.co/xq49Yn8T/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0009.jpg',
+    url: 'https://wsrv.nl/?url=i.ibb.co/xq49Yn8T/Nombramiento-Docente-2027-Mapas-001-020-compressed-page-0009.jpg&w=520&output=webp&q=75',
     alt: 'Vista previa del mapa visual 8 para el Nombramiento Docente 2027',
     label: 'Muestra 8',
   },
@@ -321,7 +321,7 @@ export const BONUSES: BonusItem[] = [
     number: 1,
     title: 'Simulacros Cronometrados',
     price: 'S/ 39',
-    image: 'https://i.ibb.co/4Q4c0NM/FILE.webp',
+    image: 'https://wsrv.nl/?url=i.ibb.co/4Q4c0NM/FILE.webp&w=520&output=webp&q=75',
     description: 'Practica con las condiciones reales de tiempo y presión de la Prueba Nacional.',
     checks: [
       'Simulacros completos tipo concurso',
@@ -333,7 +333,7 @@ export const BONUSES: BonusItem[] = [
     number: 2,
     title: 'Banco de Preguntas por Tema',
     price: 'S/ 29',
-    image: 'https://i.ibb.co/QjJ68H3N/FILE-1.webp',
+    image: 'https://wsrv.nl/?url=i.ibb.co/QjJ68H3N/FILE-1.webp&w=520&output=webp&q=75',
     description: 'Refuerza justo los temas donde fallas con preguntas separadas por bloque.',
     checks: [
       'Preguntas clasificadas por área',
@@ -345,7 +345,7 @@ export const BONUSES: BonusItem[] = [
     number: 3,
     title: 'Plan de Estudio Semana a Semana',
     price: 'S/ 19',
-    image: 'https://i.ibb.co/qFMVk0N1/FILE-2.webp',
+    image: 'https://wsrv.nl/?url=i.ibb.co/qFMVk0N1/FILE-2.webp&w=520&output=webp&q=75',
     description: 'Una ruta clara para avanzar cada semana sin sentirte abrumado por el temario.',
     checks: [
       'Distribución equilibrada de los 9 bloques',
@@ -357,7 +357,7 @@ export const BONUSES: BonusItem[] = [
     number: 4,
     title: 'Guía de la Alternativa Trampa',
     price: 'S/ 29',
-    image: 'https://i.ibb.co/4ZxLfGdf/FILE-3.webp',
+    image: 'https://wsrv.nl/?url=i.ibb.co/4ZxLfGdf/FILE-3.webp&w=520&output=webp&q=75',
     description: 'Aprende a detectar los distractores más usados en las casuísticas del examen.',
     checks: [
       'Patrones de distractores frecuentes',
@@ -369,7 +369,7 @@ export const BONUSES: BonusItem[] = [
     number: 5,
     title: 'Repaso de Víspera',
     price: 'S/ 24',
-    image: 'https://i.ibb.co/s9tW9fdq/FILE-4.webp',
+    image: 'https://wsrv.nl/?url=i.ibb.co/s9tW9fdq/FILE-4.webp&w=520&output=webp&q=75',
     description: 'Resumen ultra directo para revisar los datos y normas clave los días previos.',
     checks: [
       'Leyes y conceptos esenciales en síntesis',
@@ -381,7 +381,7 @@ export const BONUSES: BonusItem[] = [
     number: 6,
     title: 'Lista de Verificación de Inscripción',
     price: 'S/ 14',
-    image: 'https://i.ibb.co/KcgwmNHr/FILE-5.webp',
+    image: 'https://wsrv.nl/?url=i.ibb.co/KcgwmNHr/FILE-5.webp&w=520&output=webp&q=75',
     description: 'Asegúrate de no olvidar ningún requisito, documento o paso del concurso.',
     checks: [
       'Pasos clave del proceso de inscripción',
@@ -392,10 +392,10 @@ export const BONUSES: BonusItem[] = [
 ];
 
 export const TESTIMONIAL_IMAGES = [
-  { url: 'https://i.ibb.co/Tjv85xj/1.png', alt: 'Testimonio ilustrativo de docente 1' },
-  { url: 'https://i.ibb.co/BVr6s3Yc/2.png', alt: 'Testimonio ilustrativo de docente 2' },
-  { url: 'https://i.ibb.co/S4FPPQ4p/3.png', alt: 'Testimonio ilustrativo de docente 3' },
-  { url: 'https://i.ibb.co/xtpdFRYf/4.png', alt: 'Testimonio ilustrativo de docente 4' },
+  { url: 'https://wsrv.nl/?url=i.ibb.co/Tjv85xj/1.png&w=520&output=webp&q=75', alt: 'Testimonio de docente 1' },
+  { url: 'https://wsrv.nl/?url=i.ibb.co/BVr6s3Yc/2.png&w=520&output=webp&q=75', alt: 'Testimonio de docente 2' },
+  { url: 'https://wsrv.nl/?url=i.ibb.co/S4FPPQ4p/3.png&w=520&output=webp&q=75', alt: 'Testimonio de docente 3' },
+  { url: 'https://wsrv.nl/?url=i.ibb.co/xtpdFRYf/4.png&w=520&output=webp&q=75', alt: 'Testimonio de docente 4' },
 ];
 
 export const FAQ_ITEMS: FaqItem[] = [
