@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>+150 mapas visuales para el Nombramiento Docente 2027</title>
+    <meta
+      name="description"
+      content="Todo el temario de la Prueba Nacional, tema por tema: lo esencial, cómo lo preguntan y la clave del examen. Para docentes de Inicial, Primaria y Secundaria."
+    />
+    <meta property="og:title" content="+150 mapas visuales para el Nombramiento Docente 2027" />
+    <meta
+      property="og:description"
+      content="Todo el temario de la Prueba Nacional, tema por tema: lo esencial, cómo lo preguntan y la clave del examen."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://i.ibb.co/wN1VkWgw/FILE-6.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- PIXEL / TRACKING: LowTrack -->
+    <script>
+      window.pixelId = "lt_px_4a74946576c5";
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "https://lowtrack.com.br/pixel.js");
+      document.head.appendChild(a);
+    </script>
+    <script>
+      (function () {
+        var CHECKOUT_HOST_RE = /(^|\.)(hotmart\.com|kiwify\.com\.br|cakto\.com\.br|perfectpay\.com\.br|eduzz\.com|monetizze\.com\.br|pay\.|checkout\.)/i;
+
+        function mergeParams(rawUrl) {
+          if (!rawUrl || !window.location.search) return rawUrl;
+          if (/^(#|javascript:|mailto:|tel:|data:)/i.test(rawUrl.trim())) return rawUrl;
+          try {
+            var target = new URL(rawUrl, window.location.origin);
+            var incoming = new URLSearchParams(window.location.search);
+            var changed = false;
+            incoming.forEach(function (value, key) {
+              if (value !== "" && !target.searchParams.has(key)) {
+                target.searchParams.set(key, value);
+                changed = true;
+              }
+            });
+            return changed ? target.toString() : rawUrl;
+          } catch (e) {
+            return rawUrl;
+          }
+        }
+
+        function isCheckoutUrl(rawUrl) {
+          if (!rawUrl) return false;
+          try {
+            var parsed = new URL(rawUrl, window.location.origin);
+            return parsed.origin !== window.location.origin && CHECKOUT_HOST_RE.test(parsed.hostname);
+          } catch (e) {
+            return false;
+          }
+        }
+
+        function escapeName(name) {
+          return typeof CSS !== "undefined" && CSS.escape
+            ? CSS.escape(name)
+            : name.replace(/["\\]/g, "\\$&");
+        }
+
+        function processAnchor(el) {
+          var href = el.getAttribute("href");
+          if (isCheckoutUrl(href) || el.hasAttribute("data-checkout")) {
+            var updated = mergeParams(href);
+            if (updated !== href) el.setAttribute("href", updated);
+          }
+        }
+
+        function processForm(form, incoming) {
+          var action = form.getAttribute("action");
+          if (isCheckoutUrl(action) || form.hasAttribute("data-checkout")) {
+            var updatedAction = mergeParams(action);
+            if (updatedAction !== action) form.setAttribute("action", updatedAction);
+            incoming.forEach(function (value, key) {
+              if (value === "" || form.querySelector('input[name="' + escapeName(key) + '"]')) return;
+              var input = document.createElement("input");
+              input.type = "hidden";
+              input.name = key;
+              input.value = value;
+              form.appendChild(input);
+            });
+          }
+        }
+
+        function processIframe(frame) {
+          var src = frame.getAttribute("src");
+          if (isCheckoutUrl(src) || frame.hasAttribute("data-checkout")) {
+            var updatedSrc = mergeParams(src);
+            if (updatedSrc !== src) frame.setAttribute("src", updatedSrc);
+          }
+        }
+
+        function processOnClick(el) {
+          var handler = el.getAttribute("onclick");
+          if (!handler || !/https?:\/\//i.test(handler)) return;
+          var updatedHandler = handler.replace(/https?:\/\/[^'"\s)]+/gi, function (match) {
+            return isCheckoutUrl(match) ? mergeParams(match) : match;
+          });
+          if (updatedHandler !== handler) el.setAttribute("onclick", updatedHandler);
+        }
+
+        function applyParams(root) {
+          if (!window.location.search || !root) return;
+          var incoming = new URLSearchParams(window.location.search);
+
+          if (root.nodeType === 1 && root.matches) {
+            if (root.matches("a[href]")) processAnchor(root);
+            if (root.matches("form[action]")) processForm(root, incoming);
+            if (root.matches("iframe[src]")) processIframe(root);
+            if (root.matches("[onclick]")) processOnClick(root);
+          }
+
+          if (!root.querySelectorAll) return;
+          root.querySelectorAll("a[href]").forEach(processAnchor);
+          root.querySelectorAll("form[action]").forEach(function (form) {
+            processForm(form, incoming);
+          });
+          root.querySelectorAll("iframe[src]").forEach(processIframe);
+          root.querySelectorAll("[onclick]").forEach(processOnClick);
+        }
+
+        function boot() {
+          applyParams(document);
+          if (typeof MutationObserver !== "undefined" && document.body) {
+            var observer = new MutationObserver(function (mutations) {
+              mutations.forEach(function (m) {
+                m.addedNodes.forEach(function (node) {
+                  if (node && node.nodeType === 1) {
+                    applyParams(node);
+                  }
+                });
+              });
+            });
+            observer.observe(document.body, { childList: true, subtree: true });
+          }
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", boot);
+        } else {
+          boot();
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

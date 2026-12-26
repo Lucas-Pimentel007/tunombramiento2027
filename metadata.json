@@ -1,0 +1,6 @@
+{
+  "name": "+150 Mapas Visuales · Nombramiento Docente 2027",
+  "description": "Todo el temario de la Prueba Nacional del Nombramiento Docente 2027 en más de 150 mapas visuales en PDF tamaño A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
