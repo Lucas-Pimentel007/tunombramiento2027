@@ -77,6 +77,11 @@ export default function App() {
               <span className="text-[#9A6206]">Nombramiento Docente</span> 2027
             </h1>
 
+            <p className="mt-3 max-w-2xl mx-auto text-[13px] sm:text-sm font-semibold leading-snug text-[#14707A]">
+              Temario completo por áreas de la prueba · Basado en la norma oficial
+              2026–2027 (RVM 195-2026-MINEDU)
+            </p>
+
             <p className="mt-4 max-w-2xl mx-auto text-[15px] sm:text-lg leading-relaxed text-[#2B2B2B]">
               Todo el temario de la Prueba Nacional, tema por tema: lo esencial,
               cómo lo preguntan y la clave del examen. Para docentes de Inicial,
@@ -105,6 +110,39 @@ export default function App() {
               >
                 QUIERO ESTUDIAR CON LOS MAPAS
               </button>
+
+              <a
+                href="https://drive.google.com/drive/u/1/folders/109Sw4HE54o_iJb609m66ZVyFnivXTCe-"
+                target="_blank"
+                rel="noopener"
+                className="mt-3 w-full sm:w-auto sm:min-w-[340px] inline-flex items-center justify-center rounded-xl border border-[#0F2B46]/30 bg-white/80 hover:bg-white text-[#0F2B46] font-semibold text-sm px-6 py-3 transition-colors"
+              >
+                Ver muestra gratis (3 mapas)
+              </a>
+
+              <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-[13px] font-medium text-[#0F2B46]">
+                <span className="inline-flex items-center gap-1.5">
+                  <Check
+                    className="w-4 h-4 text-[#18864B] shrink-0 stroke-[2.75]"
+                    aria-hidden="true"
+                  />
+                  <span>Pago único en soles</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Check
+                    className="w-4 h-4 text-[#18864B] shrink-0 stroke-[2.75]"
+                    aria-hidden="true"
+                  />
+                  <span>Garantía de 7 días</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Check
+                    className="w-4 h-4 text-[#18864B] shrink-0 stroke-[2.75]"
+                    aria-hidden="true"
+                  />
+                  <span>PDF para celular o imprimir</span>
+                </span>
+              </div>
 
               <p className="mt-3 inline-flex items-center justify-center gap-1.5 text-xs sm:text-[13px] font-medium text-[#2B2B2B]/80">
                 <Lock className="w-3.5 h-3.5 text-[#14707A] shrink-0" aria-hidden="true" />
@@ -197,7 +235,10 @@ export default function App() {
         </section>
 
         {/* SECCIÓN 5 — ASÍ ES POR DENTRO */}
-        <section className="w-full bg-[#FBF6EC] pt-14 pb-14 sm:pt-18 sm:pb-18">
+        <section
+          id="asi-es-por-dentro"
+          className="w-full bg-[#FBF6EC] pt-14 pb-14 sm:pt-18 sm:pb-18 scroll-mt-4"
+        >
           <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
             <SectionEyebrow>ASÍ ES POR DENTRO</SectionEyebrow>
             <h2 className="mt-2.5 text-[28px] sm:text-4xl font-extrabold leading-tight text-[#0F2B46]">
