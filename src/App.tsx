@@ -587,7 +587,11 @@ export default function App() {
                   QUIERO EL BÁSICO
                 </button>
 
-                <p className="mt-3 flex items-center justify-center gap-1.5 text-xs text-[#2B2B2B]/70">
+                <p className="mt-2.5 text-center text-xs text-[#2B2B2B]/75">
+                  Paga con Yape, tarjeta, PayPal o en efectivo en un agente
+                </p>
+
+                <p className="mt-2 flex items-center justify-center gap-1.5 text-xs text-[#2B2B2B]/70">
                   <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                   <span>Pago 100% seguro</span>
                 </p>
@@ -695,11 +699,95 @@ export default function App() {
                   QUIERO EL COMPLETO
                 </a>
 
+                <p className="mt-2.5 text-center text-xs text-[#2B2B2B]/75">
+                  Paga con Yape, tarjeta, PayPal o en efectivo en un agente
+                </p>
+
                 <div className="mt-4 rounded-xl bg-[#FEF3C7] border border-[#E8A33D]/50 px-4 py-3 text-center">
                   <p className="text-xs sm:text-[13px] font-semibold text-[#0F2B46]">
                     La mayoría elige el Plan Completo por los 6 bonos.
                   </p>
                 </div>
+              </div>
+            </div>
+
+            {/* Guía compacta de pago en efectivo (PagoEfectivo) */}
+            <div className="mt-9 rounded-2xl bg-[#FBF6EC] border border-[#E8A33D]/45 px-5 py-7 sm:px-8 sm:py-8 shadow-[0_4px_16px_rgba(15,43,70,0.05)]">
+              <h3 className="text-center text-xl sm:text-2xl font-extrabold leading-snug text-[#0F2B46]">
+                ¿No tienes Yape? Paga en efectivo en un agente
+              </h3>
+
+              <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+                <div className="rounded-xl bg-white p-4 border border-[#0F2B46]/8 shadow-[0_2px_10px_rgba(15,43,70,0.04)] flex flex-col gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#E8A33D] text-xs font-extrabold text-[#0F2B46] shrink-0">
+                      1
+                    </span>
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-[#9A6206]">
+                      Paso 1
+                    </span>
+                  </div>
+                  <p className="text-sm leading-relaxed text-[#2B2B2B]">
+                    Toca en el botón de compra y elige PagoEfectivo en el
+                    checkout seguro de Hotmart.
+                  </p>
+                </div>
+
+                <div className="rounded-xl bg-white p-4 border border-[#0F2B46]/8 shadow-[0_2px_10px_rgba(15,43,70,0.04)] flex flex-col gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#E8A33D] text-xs font-extrabold text-[#0F2B46] shrink-0">
+                      2
+                    </span>
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-[#9A6206]">
+                      Paso 2
+                    </span>
+                  </div>
+                  <p className="text-sm leading-relaxed text-[#2B2B2B]">
+                    El sistema te genera un código de pago. Guárdalo o tómale
+                    una captura.
+                  </p>
+                </div>
+
+                <div className="rounded-xl bg-white p-4 border border-[#0F2B46]/8 shadow-[0_2px_10px_rgba(15,43,70,0.04)] flex flex-col gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#E8A33D] text-xs font-extrabold text-[#0F2B46] shrink-0">
+                      3
+                    </span>
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-[#9A6206]">
+                      Paso 3
+                    </span>
+                  </div>
+                  <p className="text-sm leading-relaxed text-[#2B2B2B]">
+                    Paga en efectivo en cualquier agente autorizado (BCP,
+                    Interbank, BBVA, Kasnet o Western Union) y tu acceso llega
+                    automáticamente a tu correo.
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-6 pt-5 border-t border-[#0F2B46]/10 text-center">
+                <p className="text-xs sm:text-[13px] font-bold text-[#0F2B46]">
+                  Formas de pago aceptadas:
+                </p>
+
+                <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
+                  <span className="rounded-lg bg-white border border-[#0F2B46]/15 px-3 py-1.5 text-xs font-bold text-[#0F2B46] shadow-[0_1px_4px_rgba(15,43,70,0.04)]">
+                    Yape
+                  </span>
+                  <span className="rounded-lg bg-white border border-[#E8A33D]/70 px-3 py-1.5 text-xs font-bold text-[#0F2B46] shadow-[0_1px_4px_rgba(15,43,70,0.04)]">
+                    PagoEfectivo (agente)
+                  </span>
+                  <span className="rounded-lg bg-white border border-[#0F2B46]/15 px-3 py-1.5 text-xs font-bold text-[#0F2B46] shadow-[0_1px_4px_rgba(15,43,70,0.04)]">
+                    Tarjeta de crédito/débito
+                  </span>
+                  <span className="rounded-lg bg-white border border-[#0F2B46]/15 px-3 py-1.5 text-xs font-bold text-[#0F2B46] shadow-[0_1px_4px_rgba(15,43,70,0.04)]">
+                    PayPal
+                  </span>
+                </div>
+
+                <p className="mt-3 text-xs font-medium text-[#2B2B2B]/75">
+                  Acceso inmediato tras confirmar el pago.
+                </p>
               </div>
             </div>
           </div>
